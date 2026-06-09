@@ -1,0 +1,23 @@
+{
+    "name": "@shubhamboghara/aadhaar-qr-scanner",
+    "version": "1.0.0",
+    "description": "An offline utility to scan image-based Aadhaar QR codes and decode the secure compressed data.",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "aadhaar",
+        "uidai",
+        "qr-code",
+        "decoder",
+        "scanner",
+        "offline-kyc"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "jimp": "^0.22.10",
+        "jsqr": "^1.4.0"
+    }
+}
